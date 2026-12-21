@@ -100,6 +100,14 @@ Created visualizations using Pandas, Matplotlib and Seaborn.
 
 ### 5. Power BI – Interactive Dashboard
 
+The interactive Power BI dashboard provides insights into e-commerce business performance, including revenue trends, customer segmentation, payment analysis, delivery performance, and customer reviews.
+
+**Download Power BI Dashboard (.pbix):**
+
+[Click here to download the E-Commerce Power BI Dashboard](https://drive.google.com/file/d/1G0WUpKzfaE0ep4AQKdp_rm7QlfIztx11/view?usp=sharing)
+
+*Note: Download the PBIX file and open it using Microsoft Power BI Desktop.*
+
 Developed an interactive dashboard to monitor key business metrics.
 
 **Key Performance Indicators (KPIs):**
